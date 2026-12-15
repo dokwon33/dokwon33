@@ -11,6 +11,12 @@
 
 ### 🎓 SKALA Projects
 
+🗺️ **Agent MAP — 온톨로지 기반 사내 AI Agent 현황 지도** — SKALA 최종 프로젝트, 5인 팀 PM
+구성원이 직접 만든 사내 AI Agent가 빠르게 늘면서 생긴 현황 파악, 중복 개발, 정보 최신화 문제를 해결합니다. Agent를 조직, 업무 기능, 데이터, 민감도와 연결해 지도로 보여주고, 비슷한 Agent를 근거와 함께 중복 후보로 제시합니다.
+- 담당: PM · Data Architect · Infra — 팔란티어 정의 기반 온톨로지 4축(Object · Link · Function · Action)과 DB 스키마(PostgreSQL + pgvector), AWS EKS 배포와 운영, 설계 결정 기록 (팀 머지 PR 187건 중 90건)
+- AI는 근거가 붙은 후보만 제안하고, 통합 여부와 정보 변경은 관리 조직이 승인하도록 설계
+- LLM 하루 호출 상한을 두고, LLM이 멈춰도 조회와 검수는 동작하도록 분리
+
 🤝 **[KV Cache 기술 비교 평가 시스템 (TurboQuant vs ITME)](https://github.com/dokwon33/capstone-v1)** — 6인 팀
 LangGraph 멀티에이전트와 Agentic RAG로 KV Cache 최적화 기술을 SW와 HW 관점에서 근거 기반으로 비교 평가합니다.
 - 담당: LangGraph 상태와 라우팅 설계, 에이전트 간 공통 계약, 재시도 정책과 SQLite 체크포인트 기반 재개, 실패 기록 처리
@@ -67,6 +73,8 @@ PHP 기반 문제 DB, 로그인, 게시판, 랭킹 기능
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 
